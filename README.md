@@ -1,16 +1,54 @@
-# React + Vite
+# 🚗 Admin Dashboard — P Project 차량 분석 관리자 웹페이지
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**P 프로젝트**의 관리자용 웹 대시보드 프론트엔드입니다.  
+앱 사용자의 차량 분석 요청, 사용자 정보, 차량 데이터 등을 한눈에 관리할 수 있도록 구성된 내부 운영 페이지입니다.
 
-Currently, two official plugins are available:
+Flutter로 개발 중인 사용자 앱과는 별도로,  
+**React + Vite 기반**으로 제작된 독립된 관리자 웹 서비스입니다.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ 주요 기능
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 📊 1. 대시보드 (Dashboard)
+- 오늘 시세 조회 수
+- 전체 누적 조회 수
+- 평균 신뢰도 표시
+- 인기 모델 조회수 바 차트
+- 일별 분석 요청 수 라인 차트
 
-## Expanding the ESLint configuration
+### 🚘 2. 차량 데이터 관리 (Vehicle Data Management)
+- 모델명 / 브랜드 검색 필터
+- CSV 기반 실제 데이터와 연동 예정 (현재는 더미 데이터)
+- 차량 목록 테이블 보기
+- **상세 옵션 보기 모달**  
+  (성능 점검 별점, 무사고 여부, 옵션 체크, 지역 표시)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 👤 3. 사용자 관리 (User Management)
+- 유저 ID / 닉네임 / 전화번호 / 권한 검색
+- 테이블 행 기반 관리 기능  
+  - 수정(향후 모달 추가 예정)
+  - 삭제(프론트에서 즉시 행 제거 구현)
+- 페이지네이션 UI
+
+### 📄 4. 분석 이력 (Analysis History)
+- 유저 ID / 모델 / 날짜 검색
+- 날짜 필드는 캘린더(date input)로 선택 가능
+- 예상가 / 신뢰도 / 분석 시간 정보 확인 가능
+
+---
+
+## 🏗 기술 스택
+
+| 영역 | 사용 기술 |
+|------|-----------|
+| Frontend | **React**, **Vite**, JavaScript |
+| UI | Custom CSS (Figma 디자인 기반) |
+| Build Tool | Vite |
+| Chart | SVG 기반 커스텀 렌더링 (Bar & Line Charts) |
+| Data | 현재 더미 데이터 / 추후 API 연동 예정 |
+
+---
+
+
+
